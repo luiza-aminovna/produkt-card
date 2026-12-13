@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Настя",
+      "surname": "Сергеева",
+      "email": "nastyas@example.com",
+      "age": 22
+    },
+    {
+      "id": 2,
+      "name": "Данияр",
+      "surname": "Ахметов",
+      "email": "daniyar@example.com",
+      "age": 25
+    },
+    {
+      "id": 3,
+      "name": "Аня",
+      "surname": "Макарова",
+      "email": "anya_m@example.com",
+      "age": 20
+    }
+  ]
+}
