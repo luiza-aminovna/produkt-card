@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+}
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px 0;
+}
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: blue;
+  color: white;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0, 5;
+  cursor: not-allowed;
+}
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+.user-card {
+  width: 240px;
+  padding: 20px;
+  background-color: #f5f6fa;
+  border: 1px solid #f5f6fa;
+  border-radius: 10px;
+  text-align: left;
+}
+.user-card h3 {
+  margin-top: 0;
+}
+.delete-btn {
+  background-color: brown;
+}
+#status-massage {
+  min-height: 24px;
+  font-size: 18px;
+}
+.hidden {
+  display: none;
+}
